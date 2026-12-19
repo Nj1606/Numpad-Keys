@@ -1,0 +1,16 @@
+[project]
+name = "numpadkeys"
+version = "0.1.0"
+description = "Use the laptop numpad (Num Lock off) and keys like Copilot as custom shortcuts on Linux"
+requires-python = ">=3.9"
+dependencies = ["evdev>=1.6"]
+
+[project.scripts]
+numpadkeys = "numpadkeys.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["numpadkeys"]
